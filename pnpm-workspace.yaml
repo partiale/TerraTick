@@ -1,0 +1,7 @@
+packages:
+  - apps/web
+onlyBuiltDependencies:
+  - unrs-resolver
+confirmModulesPurge: false
+allowBuilds:
+  unrs-resolver: true

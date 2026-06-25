@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-soil: #463f32;
+  --color-soil-soft: #665e4f;
+  --color-moss: #6f7d4f;
+  --color-sage: #aab38b;
+  --color-clay: #bf7650;
+  --color-terracotta: #d99a6c;
+  --color-linen: #f7efe3;
+  --color-paper: #fffaf2;
+  --color-cream: #efe0c8;
+  --color-danger: #a64735;
+  --shadow-soft: 0 18px 50px rgba(70, 63, 50, 0.12);
+  --shadow-inner-soft: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 8% 5%, rgba(191, 118, 80, 0.18), transparent 30rem),
+    radial-gradient(circle at 82% 2%, rgba(111, 125, 79, 0.15), transparent 26rem),
+    linear-gradient(135deg, #f8efe1 0%, #ece0c9 48%, #e7dbc2 100%);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: theme(colors.soil);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  content: "";
+  opacity: 0.34;
+  background-image:
+    linear-gradient(rgba(70, 63, 50, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(70, 63, 50, 0.04) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(to bottom, black, transparent 82%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.brand-mark {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  filter: drop-shadow(0 12px 18px rgba(70, 63, 50, 0.16));
+}
+
+.brand-mark svg {
+  width: 100%;
+  height: 100%;
+}
+
+.spin {
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

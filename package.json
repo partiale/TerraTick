@@ -1,0 +1,17 @@
+{
+  "name": "terratick",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.7.0",
+  "description": "Go + Next.js scheduled task management platform.",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:web": "pnpm --dir apps/web run dev",
+    "build:web": "pnpm --dir apps/web run build",
+    "typecheck:web": "pnpm --dir apps/web run typecheck",
+    "dev:api": "cd apps/api && go run ./cmd/server",
+    "test:api": "cd apps/api && go test ./..."
+  }
+}
